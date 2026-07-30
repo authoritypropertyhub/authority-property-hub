@@ -1,21 +1,28 @@
 export default function Hero() {
   return (
-    <section className="bg-white py-20 px-6 text-center">
-      <h1 className="text-5xl font-bold text-gray-900">
-        Authority Property Hub
+    <section className="text-center py-16">
+
+      <h1 className="text-5xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+        🏡 India's Property Hub
       </h1>
 
-      <p className="mt-6 text-xl text-gray-600">
-        All Government Plot & Housing Schemes in One Place
+      <p className="mt-6 text-xl text-gray-600 max-w-4xl mx-auto leading-8">
+        India's Largest Portal for Government Housing Schemes,
+        Residential Plots, Flats, Commercial, Industrial &
+        Institutional Properties.
       </p>
 
       <div className="mt-10">
-        <input
-          type="text"
-          placeholder="🔍 Search State, Authority or Scheme..."
-          className="w-full max-w-2xl p-4 border rounded-xl shadow"
-        />
+
+        <a
+          href="#states"
+          className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-xl text-lg font-semibold transition"
+        >
+          Browse Properties
+        </a>
+
       </div>
+
     </section>
   );
 }

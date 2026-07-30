@@ -1,22 +1,35 @@
-export const states = [
+import { State } from "@/types/state";
+
+export const states: State[] = [
   {
     id: 1,
+
     name: "Uttar Pradesh",
-    slug: "uttar-pradesh"
+
+    slug: "uttar-pradesh",
   },
+
   {
     id: 2,
+
     name: "Maharashtra",
-    slug: "maharashtra"
+
+    slug: "maharashtra",
   },
+
   {
     id: 3,
+
     name: "Delhi",
-    slug: "delhi"
+
+    slug: "delhi",
   },
+
   {
     id: 4,
+
     name: "Haryana",
-    slug: "haryana"
-  }
+
+    slug: "haryana",
+  },
 ];
