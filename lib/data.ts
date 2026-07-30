@@ -1,19 +1,22 @@
 import { states } from "@/data/states";
 import { uttarPradeshAuthorities } from "@/data/authorities/uttar-pradesh";
 import { yeidaSchemes } from "@/data/schemes/yeida";
-
+import { noidaSchemes } from "@/data/schemes/noida";
 /* ===========================
    MASTER DATA REGISTRY
 =========================== */
-
+const schemes = {
+  yeida: yeidaSchemes,
+  noida: noidaSchemes,
+};
 const authorities = {
   "uttar-pradesh": uttarPradeshAuthorities,
 };
 
 const schemes = {
   yeida: yeidaSchemes,
+  noida: noidaSchemes,
 };
-
 /* ===========================
    STATES
 =========================== */
